@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sanjeev Mukhia  
 
-🚀 **Full-Stack / Front-End Developer | 9+ Years Experience | ReactJS | Angular | Blazor | ASP.NET MVC | WEB API | .NET | Cloud (Azure & AWS)**  
+🚀 **Full-Stack / Front-End Developer | 10+ Years Experience | ReactJS | Angular | Blazor | ASP.NET MVC | WEB API | .NET | Cloud (Azure & AWS)**  
 
 💡 Passionate about building scalable, user-centric, and high-performance applications.  
 🎯 I love solving complex problems with clean, efficient code and modern technologies.  
@@ -9,7 +9,7 @@
 
 ## 🧑‍💻 Professional Summary  
 
-With over **9 years of experience** in software development, I specialize in designing and building enterprise-grade applications using **ReactJS, Angular, Blazor, ASP.NET MVC, ASP.NET Web API, .NET Core, and cloud platforms (Azure & AWS)**.  
+With over **10 years of experience** in software development, I specialize in designing and building enterprise-grade applications using **ReactJS, Angular, Blazor, ASP.NET MVC, ASP.NET Web API, .NET Core, and cloud platforms (Azure & AWS)**.  
 
 - ✅ Strong expertise in **front-end development** with **5+ years of ReactJS experience**.
 - ✅ Strong expertise in **front-end development** with **4+ years of Angular experience**.
